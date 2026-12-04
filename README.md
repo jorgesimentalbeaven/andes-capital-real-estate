@@ -98,7 +98,27 @@ Business Analyst | Data Analytics | Business Intelligence
 
 ---
 
+## Dashboards
 
+---
+
+<img width="1532" height="851" alt="image" src="https://github.com/user-attachments/assets/ac25cc58-9d97-4350-9b86-a9c1236adf65" />
+
+---
+
+<img width="1651" height="912" alt="image" src="https://github.com/user-attachments/assets/8f5d79fb-2907-4746-b27b-0e4f41b0a6a6" />
+
+---
+
+<img width="1511" height="912" alt="image" src="https://github.com/user-attachments/assets/93bbc3e7-c133-49d8-8e2b-168b2c353736" />
+
+---
+
+<img width="1510" height="847" alt="image" src="https://github.com/user-attachments/assets/da78e3b3-5660-4285-87cf-c158e29a1b81" />
+
+---
+
+<img width="1523" height="860" alt="image" src="https://github.com/user-attachments/assets/449fc242-8785-492e-a045-8428421efbb6" />
 
 ---
 
