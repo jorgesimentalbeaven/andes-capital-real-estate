@@ -98,6 +98,10 @@ Business Analyst | Data Analytics | Business Intelligence
 
 ---
 
+
+
+---
+
 ## Portfolio
 
 🔗 Portfolio Principal:
