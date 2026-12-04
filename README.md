@@ -10,6 +10,19 @@ El objetivo principal fue transformar datos dispersos en información ejecutiva 
 
 ---
 
+## Dataset
+
+El análisis integró información relacionada con:
+
+- Ventas
+- Clientes
+- Propiedades
+- Calendario
+
+La información fue modelada mediante un esquema estrella para facilitar el análisis y la construcción de indicadores ejecutivos.
+
+---
+
 ## Herramientas Utilizadas
 
 - Power BI
@@ -70,6 +83,17 @@ Indicadores incluidos:
 La integración adecuada de datos mediante un modelo estrella permite transformar información dispersa en conocimiento útil para la toma de decisiones estratégicas y el seguimiento del desempeño empresarial.
 
 ---
+
+## Impacto de Negocio
+
+La solución desarrollada permitió consolidar información comercial e inmobiliaria en una única herramienta de Business Intelligence, facilitando el análisis de desempeño y apoyando la toma de decisiones estratégicas.
+
+---
+
+## Portfolio
+
+🔗 Portfolio Principal:
+https://github.com/jorgesimentalbeaven/jorge-simental-portfolio
 
 ## Autor
 
