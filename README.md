@@ -98,7 +98,7 @@ Business Analyst | Data Analytics | Business Intelligence
 
 ---
 
-## Dashboards
+## Dashboard Overview
 
 ---
 
