@@ -90,13 +90,16 @@ La solución desarrollada permitió consolidar información comercial e inmobili
 
 ---
 
-## Portfolio
-
-🔗 Portfolio Principal:
-https://github.com/jorgesimentalbeaven/jorge-simental-portfolio
-
 ## Autor
 
 Jorge Arturo Simental Beaven Murúa
 
 Business Analyst | Data Analytics | Business Intelligence
+
+---
+
+## Portfolio
+
+🔗 Portfolio Principal:
+https://github.com/jorgesimentalbeaven/jorge-simental-portfolio
+
